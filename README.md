@@ -169,3 +169,5 @@ No full-night run has been tested yet either. If you try it, please [open an iss
 ## License
 
 [MIT](LICENSE). You can use, change and share it freely. It comes with no warranty.
+
+Made by [Codimis](https://codimis.com), an independent studio building games and apps.
